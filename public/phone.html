@@ -1,0 +1,8 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#240f2c">
+<title>Scan to Play</title><link rel="icon" href="data:,"><link rel="stylesheet" href="phone.css"></head><body>
+<div class="screen"><video id="v" playsinline controls autoplay></video><button id="sound" hidden>Tap for sound</button><button id="over" hidden>Start from the beginning</button><p id="msg" role="status">Starting your video…</p></div>
+<main><a id="back" hidden>All videos</a><h1 id="title"></h1><p id="detail"></p>
+<section id="audioBox" hidden><h2>Audio</h2><div id="audio" class="opts"></div></section>
+<section id="subBox" hidden><h2>Subtitles</h2><div id="subs" class="opts"></div></section>
+<section id="moreBox" hidden><h2>On this ticket</h2><div id="more"></div></section></main>
+<script src="hls.js"></script><script src="phone.js"></script></body></html>

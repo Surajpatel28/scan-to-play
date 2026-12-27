@@ -1,0 +1,6 @@
+node_modules/
+release/
+bin/
+recent-phones.json
+phone-library.json
+*.log

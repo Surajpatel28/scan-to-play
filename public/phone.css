@@ -1,0 +1,26 @@
+@font-face{font-family:Bricolage;src:url(font.woff2) format("woff2");font-weight:200 800;font-stretch:75% 100%}
+*{box-sizing:border-box}[hidden]{display:none!important}
+body{margin:0;background:#31143b;color:#ffe3ea;font:17px/1.4 Bricolage,sans-serif}
+.screen{position:sticky;top:0;z-index:1;background:#000;padding-top:env(safe-area-inset-top)}
+video{display:block;width:100%;aspect-ratio:16/9;max-height:100vh;background:#000}
+button{font:inherit;color:inherit;border:0;cursor:pointer}
+#sound,#over{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);background:#ffb52e;color:#240f2c;font-weight:700;font-size:20px;padding:14px 26px;border-radius:8px;white-space:nowrap}
+#msg{position:absolute;inset:auto 0 68%;text-align:center;margin:0;padding:0 20px;pointer-events:none}#msg:empty{display:none}
+main{padding:22px 20px calc(32px + env(safe-area-inset-bottom));max-width:720px;margin:auto}
+h1{font-size:32px;line-height:1;font-weight:760;font-stretch:76%;margin:0 0 8px;text-wrap:balance}
+#detail{margin:0;color:#d3aebf}h2{font-size:17px;margin:26px 0 10px}
+.opts{display:flex;flex-wrap:wrap;gap:8px}
+.opts button{background:#46204f;border-radius:6px;padding:11px 18px;min-height:44px}
+.opts [aria-pressed=true]{background:#ffe3ea;color:#240f2c;font-weight:650}
+#more button{display:block;width:100%;text-align:left;background:none;padding:13px 0;min-height:44px}
+#more [aria-current=true]{color:#ffb52e;font-weight:650}
+:focus-visible{outline:3px solid #9be8c8;outline-offset:2px}
+@media(orientation:landscape) and (max-height:500px){video{height:100vh;aspect-ratio:auto}}
+#back{display:inline-block;color:#ffb52e;font-weight:650;padding:6px 0 14px}
+.shelf{padding-top:calc(28px + env(safe-area-inset-top))}
+.shelf input{width:100%;font:inherit;color:inherit;background:#46204f;border:0;border-radius:6px;padding:12px 14px;margin:14px 0 12px}
+.shelf input::placeholder{color:#d3aebf}
+#list button{display:grid;grid-template-columns:120px minmax(0,1fr);gap:14px;align-items:center;width:100%;text-align:left;background:none;padding:8px 0}
+#list img{width:120px;height:68px;object-fit:cover;border-radius:4px;background:#240f2c}
+#list strong{display:block;font-weight:650;line-height:1.2;overflow-wrap:anywhere}#list small{color:#d3aebf;font-size:15px}
+#list button:disabled{opacity:.5}#note{min-height:1.4em;margin:0}

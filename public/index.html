@@ -1,0 +1,26 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Scan to Play</title><link rel="icon" href="data:,"><link rel="stylesheet" href="app.css"></head><body>
+<main>
+  <section class="booth">
+    <h1>Send a film to your phone</h1>
+    <div class="head"><h2>What are you watching?</h2><button id="browse" class="quiet">Browse this laptop</button></div>
+    <label class="search"><span class="sr">Search your videos</span><input id="search" type="search" placeholder="Search your videos"></label>
+    <div id="films" class="films" role="group" aria-label="Videos"><p class="note">Looking through Downloads, Videos and Desktop…</p></div>
+    <h2>Which phone?</h2>
+    <div class="kinds" role="radiogroup" aria-label="Phone type">
+      <label><input type="radio" name="kind" value="iphone" checked><span>iPhone</span></label>
+      <label><input type="radio" name="kind" value="android"><span>Android</span></label>
+    </div>
+    <div id="models" class="models" role="radiogroup" aria-label="Phone model"></div>
+  </section>
+  <aside>
+    <article id="ticket" class="ticket">
+      <div class="film"><p id="tTitle" class="title">Pick a video</p><p id="tDetail"></p><p id="tPhone"></p></div>
+      <div class="stub"><div id="qr" class="qr"></div><p id="stubText"></p><button id="make" disabled>Make QR code</button></div>
+    </article>
+    <div id="live" class="live" hidden><p id="viewer" role="status"></p><ul id="prep"></ul><p id="url" class="url"></p><button id="stop" class="quiet">Stop sharing</button></div>
+    <section class="lib"><h2>Pick from your phone instead</h2><p id="libText"></p><div id="libQr" class="qr"></div><p id="libUrl" class="url"></p>
+      <button id="libOn" class="quiet">Turn on phone library</button><button id="libOff" class="quiet" hidden>Turn off phone library</button></section>
+    <p id="error" class="error" role="alert"></p>
+  </aside>
+</main><script src="phones.js"></script><script src="app.js"></script></body></html>

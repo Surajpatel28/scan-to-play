@@ -1,0 +1,63 @@
+{
+  "name": "scan-to-play",
+  "version": "1.1.0",
+  "description": "Send a video from this laptop to your phone with a QR code",
+  "main": "desktop.js",
+  "scripts": {
+    "start": "node server.js",
+    "app": "electron .",
+    "dist": "electron-builder --win nsis"
+  },
+  "keywords": [],
+  "author": "Scan to Play",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@fontsource-variable/bricolage-grotesque": "^6.0.0",
+    "hls.js": "^1.7.5",
+    "qrcode": "^1.5.4"
+  },
+  "devDependencies": {
+    "electron": "^45.8.2",
+    "electron-builder": "^26.18.0"
+  },
+  "productName": "Scan to Play",
+  "private": true,
+  "build": {
+    "appId": "local.scantoplay.app",
+    "directories": {
+      "output": "release"
+    },
+    "files": [
+      "desktop.js",
+      "server.js",
+      "media.js",
+      "icon.ico",
+      "public/**",
+      "package.json",
+      "!node_modules/hls.js/**",
+      "node_modules/hls.js/package.json",
+      "node_modules/hls.js/LICENSE",
+      "node_modules/hls.js/dist/hls.min.js"
+    ],
+    "extraResources": [
+      {
+        "from": "bin",
+        "to": "bin"
+      }
+    ],
+    "electronLanguages": [
+      "en-US"
+    ],
+    "win": {
+      "icon": "icon.ico",
+      "target": "nsis"
+    },
+    "nsis": {
+      "oneClick": true,
+      "perMachine": false,
+      "createDesktopShortcut": "always",
+      "shortcutName": "Scan to Play"
+    }
+  }
+}
